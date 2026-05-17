@@ -30,7 +30,5 @@ But you didnt come here to hear a speech, we came to see how it works? So let's 
 
 
 
-
-
 Securing use of AI.
 And Who is securing AI? We must ensure that strong security and safety practices are built into every AI feature and its usage.
