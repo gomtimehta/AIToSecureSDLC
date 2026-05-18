@@ -10,3 +10,5 @@ Let's say that authentication and authorization must be part of your baseline in
 
 Talk about how a secure-code skill can be useful in this scenario. Instantiated as needed.
 
+prompt - Get orders by branch id - and show how custom instructions are followed and security instructions as part of that.
+
