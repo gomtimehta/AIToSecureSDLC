@@ -19,7 +19,7 @@
 - Reviewing APIs, data flows, identity, and access patterns
 
 ## 4. Development Phase — 10 mins
-- AI copilots for secure coding recommendations
+- secure coding recommendations
 - Detecting insecure code patterns, secrets exposure, and dependency risks
 - AI-guided code review and remediation suggestions
 - Improving developer productivity without compromising security
