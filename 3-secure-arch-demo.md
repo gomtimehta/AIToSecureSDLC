@@ -26,4 +26,9 @@ https://docs.github.com/en/enterprise-cloud@latest/copilot/how-tos/administer-co
 Now let's use this custom agent to review the architecture.
 You can use agent's response and ask Copilot to fix the issues. Or you can create bugs for eack of the issues for tracking and assign the issues to Cloud agent to fix them.
 
+I have created a Skill for -Reviewing APIs, data flows, identity, and access patterns. 
+Share that you can use GitHub Copilot you help you create new skills and update existing skills based on requirements written in natural language.
+
+Let's use the skill now.
+`prompt` - Review delivery api for data flow and trust boundry issues
 
