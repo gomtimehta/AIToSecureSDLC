@@ -18,5 +18,8 @@ Another example of a skill in this scenario could be - secure-frontend-inputs, w
 prompt - Get orders by branch id - and show how custom instructions are followed and security instructions as part of that.
 
 Show how skills are auto instantiated. 
-`prompt` - Create a new navigation item on home page called connect with us, with input fields name, email, role. 
+`prompt` - Create a new navigation item on home page called connect with us, with input fields name, email, role.
+
+When you assign a task (development, test) to cloud agent it, cloud agent performs SAST, Secret and dependency scan on any work it does. Sage uses GitHub Advanced security. So when you create a pull request - each push to branch and pull request gets reviewed for security code scan, secret scan and dependency scan, given you have enabled GHAS features.
+Show the pull requet add-to-downloads, how PR is reviewed. Also show security alerts autofix and security campaigns. Show the security alerts. Talk about using Copilot skills, custom agent cant replace GHAS.
 
