@@ -1,4 +1,4 @@
-Before writing tests for any component with forms or user input, invoke the skill: @workspace review this component for security issues using the frontend-security-review skill, or api security review skill
+Before writing tests for any component with forms or user input, invoke the skill: review this component for security issues using the frontend-security-review skill, or api security review skill
 The skill will identify security concerns that your tests should cover.
 
 You can create a test-security-review skill.

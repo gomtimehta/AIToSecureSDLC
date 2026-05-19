@@ -1,13 +1,17 @@
 # AI for secure planning and requirements
+Let's look at how you can use AI for secure planning and requirements. Some use cases I can think of are
+
 - Using AI to identify security requirements early
 - Turning compliance and policy requirements into actionable security stories
 - Threat modeling
 - Prioritizing risks.
 
 **Talk about customization**
- - Why to use custom prompts- with all the details you will provide to copilot-such as documents, web links, speciifc instructions to create security requirements.
+What is a Custom Prompt?
+A custom prompt is a reusable, pre-written instruction file that contains detailed context, requirements, and guidelines for GitHub Copilot to generate specific types of output. Instead of typing out all the context and instructions each time you chat with Copilot, you save them in a file and invoke them whenever needed.
 
-- Show the custom prompt 2-secure-planning-req.md created to generate secuity requirements with specific instructions.
+
+Show the custom prompt sage-secure-req .md created to generate secuity requirements with specific instructions.
 
 - Say- you can even ask Copilot to help you create the custom prompt, refine it before you use it to create the requirements.
 

@@ -51,3 +51,5 @@ Dependency/vulnerability scanning — verifies SAST, SCA, secret scanning, and c
 Pipeline access control — environment protection rules, CODEOWNERS, branch restrictions
 
 Logging & audit — detects debug mode leaks, missing SIEM forwarding
+
+Select the custom agent and prompt - review all github action workflows.

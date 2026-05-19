@@ -9,7 +9,7 @@ Uses applyTo to auto-inject into context whenever any source file (.ts, .py, .ja
 
 Let's say that authentication and authorization must be part of your baseline instructions, show how you can add that to custom instructions and it will always be followed when copilot writes the code. 
 
-And you can create skill for specific comples task that is loaded on demand when there is a match for ask.
+And you can create skill for specific complex task that is loaded on demand when there is a match for ask.
 For eg, we already have api-security-review skill. 
 
 Another example of a skill in this scenario could be - secure-frontend-inputs, which instantiates when front end feature are implemented with user input field or a you ask to review front-end for user input for security.
